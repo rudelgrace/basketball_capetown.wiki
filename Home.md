@@ -13,42 +13,43 @@ This document outlines the functional and non-functional requirements for Versio
 #### •	Profile picture upload: 
 1. Profile Viewing: 
 1. View public player profiles
-•Admin: 
-o	Player Management: 
-	View and approve/reject player registrations
-	Edit player profiles
-o	Event Management: 
-	Create and edit events (tournaments, leagues)
-	Set event dates, times, and locations
-	Publish event details to the website
-o	News Management: 
-	Create and edit news articles
-	Publish news articles to the website
-3. Non-Functional Requirements
-•	Performance: 
-o	The website should load quickly and respond promptly to user interactions.
-•	Security: 
-o	Implement robust security measures to protect user data, including: 
-	Strong password hashing
-	Secure session management
-	Input validation and sanitization
-	Regular security audits and updates
-•	Usability: 
-o	The website should be easy to navigate and use.
-o	The user interface should be intuitive and visually appealing.
-•	Accessibility: 
-o	The website should be accessible to users with disabilities.
-•	Scalability: 
-o	The website should be able to handle increasing numbers of users and data.
-4. Technical Requirements
-•	Frontend: 
-o	HTML, CSS, JavaScript
-o	Front-end framework (React, Vue, Angular) for complex interactions
-•	Backend: 
-o	PHP (Laravel, CodeIgniter) or Python (Django) for server-side logic
-o	Database (MySQL, PostgreSQL) to store user data, event information, and news articles
-•	Additional Libraries and Tools: 
-o	jQuery for DOM manipulation and AJAX requests
-o	Bootstrap for responsive design
-o	Font Awesome for icons
-By prioritizing these core features and adhering to the non-functional requirements, Version 1 of the basketball platform website will provide a solid foundation for future development.
+#### •	Admin: 
+``##### • Player Management: ``
+1. View and approve/reject player registrations
+1. Edit player profiles
+#### •	Event Management: 
+1. Create and edit events (tournaments, leagues)
+1. Set event dates, times, and locations
+1. Publish event details to the website
+#### •	News Management: 
+1. Create and edit news articles
+1. Publish news articles to the website
+## 3. Non-Functional Requirements
+### 3.1 Performance: 
+* The website should load quickly and respond promptly to user interactions.
+### 3.2 Security: 
+#### •	Implement robust security measures to protect user data, including: 
+1. Strong password hashing
+1. Secure session management
+1. Input validation and sanitization
+1. Regular security audits and updates
+#### •	Usability: 
+1. The website should be easy to navigate and use.
+1. The user interface should be intuitive and visually appealing.
+1. Accessibility: 
+1. The website should be accessible to users with disabilities.
+1. Scalability: 
+1. The website should be able to handle increasing numbers of users and data.
+## 4. Technical Requirements
+### •	Frontend: 
+1. HTML, CSS, JavaScript
+1. Front-end framework (React, Angular) for complex interactions
+### •	Backend: 
+1. PHP for server-side logic
+1. Database (MySQL) to store user data, event information, and news articles
+### •	Additional Libraries and Tools: 
+1. jQuery for DOM manipulation and AJAX requests
+1. Bootstrap for responsive design
+1. Font Awesome for icons
+
+**By prioritizing these core features and adhering to the non-functional requirements, Version 1 of the basketball platform website will provide a solid foundation for future development.**
